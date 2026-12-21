@@ -3,8 +3,8 @@
         "fileversion": 1,
         "appversion": {
             "major": 9,
-            "minor": 1,
-            "revision": 5,
+            "minor": 2,
+            "revision": 1,
             "architecture": "x64",
             "modernui": 1
         },
@@ -12,6 +12,38 @@
         "rect": [ 137.0, 294.0, 721.0, 654.0 ],
         "openinpresentation": 1,
         "boxes": [
+            {
+                "box": {
+                    "id": "obj-71",
+                    "maxclass": "newobj",
+                    "numinlets": 1,
+                    "numoutlets": 2,
+                    "outlettype": [ "", "oopsy.node4max.js error'" ],
+                    "patching_rect": [ 559.0, 679.0, 163.0, 22.0 ],
+                    "text": "t l \"oopsy.node4max.js error'\""
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-66",
+                    "maxclass": "newobj",
+                    "numinlets": 1,
+                    "numoutlets": 1,
+                    "outlettype": [ "" ],
+                    "patching_rect": [ 559.0, 615.0, 75.0, 22.0 ],
+                    "text": "dict.serialize"
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-64",
+                    "maxclass": "newobj",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 559.0, 719.5, 82.0, 22.0 ],
+                    "text": "print @level 2"
+                }
+            },
             {
                 "box": {
                     "id": "obj-46",
@@ -457,8 +489,8 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 1,
-                            "revision": 5,
+                            "minor": 2,
+                            "revision": 1,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -920,7 +952,7 @@
                 "box": {
                     "comment": "",
                     "id": "obj-43",
-                    "index": 0,
+                    "index": 1,
                     "maxclass": "inlet",
                     "numinlets": 0,
                     "numoutlets": 1,
@@ -995,8 +1027,8 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 1,
-                            "revision": 5,
+                            "minor": 2,
+                            "revision": 1,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -1203,22 +1235,6 @@
             },
             {
                 "box": {
-                    "id": "obj-8",
-                    "maxclass": "newobj",
-                    "numinlets": 2,
-                    "numoutlets": 5,
-                    "outlettype": [ "dictionary", "", "", "", "" ],
-                    "patching_rect": [ 580.0, 615.0, 50.5, 22.0 ],
-                    "saved_object_attributes": {
-                        "legacy": 1,
-                        "parameter_enable": 0,
-                        "parameter_mappable": 0
-                    },
-                    "text": "dict"
-                }
-            },
-            {
-                "box": {
                     "id": "obj-49",
                     "maxclass": "newobj",
                     "numinlets": 1,
@@ -1234,7 +1250,7 @@
                     "numinlets": 2,
                     "numoutlets": 2,
                     "outlettype": [ "", "" ],
-                    "patching_rect": [ 580.0, 583.0, 65.0, 22.0 ],
+                    "patching_rect": [ 565.0, 583.0, 65.0, 22.0 ],
                     "text": "route error"
                 }
             },
@@ -1275,8 +1291,6 @@
                     "saved_object_attributes": {
                         "autostart": 0,
                         "defer": 0,
-                        "node_bin_path": "",
-                        "npm_bin_path": "",
                         "watch": 0
                     },
                     "text": "node.script oopsy.node4max.js",
@@ -1321,8 +1335,8 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 1,
-                            "revision": 5,
+                            "minor": 2,
+                            "revision": 1,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -1429,7 +1443,7 @@
                     "outlettype": [ "", "", "" ],
                     "patching_rect": [ 371.0, 397.0000030994415, 114.0, 26.0 ],
                     "saved_object_attributes": {
-                        "filename": "oopsy.snoop",
+                        "filename": "oopsy.snoop.js",
                         "parameter_enable": 0
                     },
                     "text": "js oopsy.snoop"
@@ -1441,12 +1455,6 @@
                 "patchline": {
                     "destination": [ "obj-47", 0 ],
                     "source": [ "obj-10", 0 ]
-                }
-            },
-            {
-                "patchline": {
-                    "destination": [ "obj-5", 1 ],
-                    "source": [ "obj-12", 0 ]
                 }
             },
             {
@@ -1717,7 +1725,7 @@
             },
             {
                 "patchline": {
-                    "destination": [ "obj-8", 0 ],
+                    "destination": [ "obj-66", 0 ],
                     "source": [ "obj-44", 0 ]
                 }
             },
@@ -1735,20 +1743,8 @@
             },
             {
                 "patchline": {
-                    "destination": [ "obj-12", 0 ],
-                    "source": [ "obj-5", 2 ]
-                }
-            },
-            {
-                "patchline": {
                     "destination": [ "obj-40", 0 ],
                     "source": [ "obj-5", 0 ]
-                }
-            },
-            {
-                "patchline": {
-                    "destination": [ "obj-50", 1 ],
-                    "source": [ "obj-5", 1 ]
                 }
             },
             {
@@ -1842,8 +1838,26 @@
             },
             {
                 "patchline": {
+                    "destination": [ "obj-71", 0 ],
+                    "source": [ "obj-66", 0 ]
+                }
+            },
+            {
+                "patchline": {
                     "destination": [ "obj-41", 0 ],
                     "source": [ "obj-7", 0 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-64", 0 ],
+                    "source": [ "obj-71", 1 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-64", 0 ],
+                    "source": [ "obj-71", 0 ]
                 }
             },
             {
@@ -1870,13 +1884,6 @@
                     "source": [ "obj-9", 0 ]
                 }
             }
-        ],
-        "parameters": {
-            "obj-32": [ "live.text[2]", "FILTER", 0 ],
-            "obj-33": [ "live.text[1]", "FILTER", 0 ],
-            "obj-34": [ "live.text[3]", "FILTER", 0 ],
-            "inherited_shortname": 1
-        },
-        "autosave": 0
+        ]
     }
 }
