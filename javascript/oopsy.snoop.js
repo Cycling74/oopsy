@@ -19,6 +19,7 @@ function bang() {
 
 function configure(doExport) {
 	var pat = this.patcher.parentpatcher;
+  post('pat.name', pat.name,'\n')
 	var topmost_pat = pat;
 	while (topmost_pat.parentpatcher) {
 		topmost_pat = topmost_pat.parentpatcher;
@@ -119,6 +120,7 @@ function configure(doExport) {
 					}
 				}
 				
+        post('found gen patcher', name,'\n');
 				if (doExport) {
 					obj.message("exportcode");
 				}
@@ -129,6 +131,7 @@ function configure(doExport) {
 			obj = obj.nextobject;
 		}
 	}
+
 	find_gens(pat, names, cpps, export_path) 
 
 	if (errors) {
