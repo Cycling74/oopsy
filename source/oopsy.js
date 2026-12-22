@@ -161,7 +161,7 @@ function run() {
 	let OOPSY_TARGET_SEED = 0
 
 	let valid_soms = ['seed', 'patch_sm', 'petal_125b_sm'];
-	let valid_app_type = ['BOOT_NONE', 'BOOT_SRAM', 'BOOT_QPSI'];
+	let valid_app_type = ['BOOT_NONE', 'BOOT_SRAM', 'BOOT_QSPI'];
 	let som = 'seed';
 
 	let old_json = false;
