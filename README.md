@@ -4,7 +4,7 @@ Exporting Max Gen or RNBO patchers for the ElectroSmith Daisy hardware platforms
 
 [![Oopsy on Youtube](https://img.youtube.com/vi/fbd1CASqUmI/0.jpg)](https://www.youtube.com/playlist?list=PLZbxc8QYjD1eJHJEjzDkNB_zshbnVN6CH)
 
-Each Daisy binary can hold several gen~ patcher "apps", which can be switched between using the encoder (or switches on the DaisyField), for RNBO we currently only support one patcher per binary
+Each Daisy binary can hold several gen~ or rnbo~ patcher "apps", which can be switched between using the encoder (or switches on the DaisyField). To combine gen~ apps with rnbo~ apps simply wrap gen~ inside rnbo~ and create a rnbo multi-app build.
 
 Be aware that for RNBO you need to use the 64 MB version of the Daisy Seed (the 1 MB version is not supported).
 
