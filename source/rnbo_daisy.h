@@ -381,6 +381,11 @@ namespace oopsy
 			nullAudioCallbackRunning = false;
 			som->ChangeAudioCallback(nullAudioCallback);
 			while (!nullAudioCallbackRunning) daisy::System::Delay(1);
+			// free rnbo patcher from the heap 
+			if (rnbo) {
+				rnbo->destroy();
+				rnbo = nullptr;
+			}
 			// reset memory
 			oopsy::init();
 			// install new app:
